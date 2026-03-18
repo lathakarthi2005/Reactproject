@@ -1,0 +1,50 @@
+.movie-banner{
+height:600px;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),
+url("");
+background-size:cover;
+display:flex;
+align-items:center;
+padding:40px;
+color:white;
+}
+
+.movie-content{
+display:flex;
+gap:40px;
+}
+
+.poster{
+width:220px;
+height:300px;
+border-radius:10px;
+}
+
+.details h1{
+font-size:32px;
+}
+
+.rating{
+font-size:20px;
+margin:10px 0;
+}
+
+.trailer-btn{
+padding:10px 20px;
+background:#444;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+margin-bottom:15px;
+}
+
+.book-btn{
+padding:12px 25px;
+background:#f84464;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+

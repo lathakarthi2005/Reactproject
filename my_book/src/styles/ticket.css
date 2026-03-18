@@ -1,0 +1,111 @@
+.ticket-page{
+padding:10px;
+font-family:Arial;
+}
+
+/* date bar */
+
+.date-bar{
+display:flex;
+gap:10px;
+overflow-x:auto;
+}
+
+.date{
+text-align:center;
+padding:10px;
+border-radius:8px;
+background:#eee;
+min-width:50px;
+cursor:pointer;
+}
+
+.date.active{
+background:#f84464;
+color:white;
+}
+
+/* language */
+
+.lang{
+margin:15px 0;
+font-weight:bold;
+}
+
+/* theatre card */
+
+.theatre-card{
+background:white;
+padding:15px;
+border-radius:10px;
+margin-bottom:15px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+.cancel{
+color:gray;
+font-size:14px;
+margin:5px 0;
+}
+
+/* show times */
+
+.show-times{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-top:10px;
+}
+
+.time-btn{
+padding:10px 20px;
+border:2px solid green;
+background:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+.seat-grid{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+
+.seat{
+padding:15px;
+border:1px solid black;
+background:white;
+cursor:pointer;
+}
+
+.selected{
+background:green;
+color:white;
+}
+
+.book-btn{
+margin-top:20px;
+padding:10px 20px;
+background:#e91e63;
+color:white;
+border:none;
+border-radius:5px;
+}
+
+.success{
+color:green;
+margin-top:20px;
+}
+.time-btn{
+padding:10px 20px;
+border:1px solid green;
+background:white;
+margin:5px;
+cursor:pointer;
+border-radius:5px;
+}
+
+.active-time{
+background:green;
+color:#ffffff;
+}
